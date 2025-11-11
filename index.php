@@ -1,34 +1,31 @@
+
 <html>
 
 <head>
-    <title> NASLOV </title>
+    <title> Forma </title>
 </head>
 
 <body>
+<header> <?php include "./templates/header.php"  ?> </header>
+<nav> <?php include "./templates/nav.php"  ?> </nav>
 
-<?php 
+<form action="controller.php" method ="post">
 
-$a=5;
 
-echo "hello world";
-echo $a;
-$a="tekst";
+Ime: <input type="text" name= "ime"value=""><br>
+Prezime: <input type="text" name= "prezime"value=""><br>
+Godiste: <input type="number" name= "godiste"value=""><br>
 
-function f1()
-{
-    static $h=0;
-    $h=$h+1;
-    echo "H je sada ".$h;
-}
+<input type="submit" name="action" value="Unesi"> 
 
-f1();
-f1();
-f1();
-f1();
-f1();
-?>
+
+</form>
 
 
 
+ <footer>  <?php include "./templates/footer.php"  ?>  </footer>
 </body>
+
+
+
 </html>
